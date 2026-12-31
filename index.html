@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Casa del Buen Sazón — Cocina de Origen y Mesa</title>
+  <meta
+    name="description"
+    content="La Casa del Buen Sazón: cocina tradicional de fuego lento, ingredientes de temporada y hospitalidad cercana. Consulta nuestra carta y reserva tu mesa."
+  />
+
+  <!-- Tipografía editorial y de lectura rápida -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Ir al contenido principal</a>
+
+  <!-- Encabezado principal -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="La Casa del Buen Sazón, inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="16" cy="16" r="13" />
+            <path d="M10 19c1.5 2 3.6 3 6 3s4.5-1 6-3" />
+            <path d="M12 13h8" />
+            <path d="M16 9v4" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">La Casa del Buen Sazón</span>
+          <span class="brand-sub">Cocina de Tradición</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#la-casa" class="nav-link">La Casa</a></li>
+          <li><a href="#carta" class="nav-link">La Carta</a></li>
+          <li><a href="#espacios" class="nav-link">Espacios</a></li>
+          <li><a href="#reservaciones" class="nav-link">Reservaciones</a></li>
+          <li><a href="#ubicacion" class="nav-link">Ubicación</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="status-pill" id="live-status" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span class="status-label">Verificando horario</span>
+        </div>
+        <a href="#reservaciones" class="btn btn-primary btn-sm">Reservar mesa</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Abrir menú de navegación"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="17" x2="21" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú móvil -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Navegación móvil">
+        <ul class="mobile-nav-list">
+          <li><a href="#la-casa" class="mobile-nav-link">La Casa</a></li>
+          <li><a href="#carta" class="mobile-nav-link">La Carta</a></li>
+          <li><a href="#espacios" class="mobile-nav-link">Espacios</a></li>
+          <li><a href="#reservaciones" class="mobile-nav-link">Reservaciones</a></li>
+          <li><a href="#ubicacion" class="mobile-nav-link">Ubicación</a></li>
+        </ul>
+        <a href="#reservaciones" class="btn btn-primary btn-full mobile-cta">Reservar mesa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- Hero editorial asimétrico -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Mesa tradicional y cocina de fuego lento</p>
+          <h1 class="hero-title">
+            El sabor de casa, servido con <em>oficio y calma</em>.
+          </h1>
+          <p class="hero-lead">
+            En La Casa del Buen Sazón preparamos guisos de cocción pausada, carnes a las brasas y
+            recetas de origen con ingredientes frescos del día. Un espacio pensado para compartir
+            alrededor de la mesa sin prisas.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#reservaciones" class="btn btn-primary">
+              <span>Reservar una mesa</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m13 6 6 6-6 6" />
+              </svg>
+            </a>
+            <a href="#carta" class="btn btn-secondary">Explorar la carta</a>
+          </div>
+
+          <dl class="hero-meta">
+            <div class="meta-item">
+              <dt>Horario continuo</dt>
+              <dd>Mar a Dom, 13:00 – 23:00 h</dd>
+            </div>
+            <div class="meta-item">
+              <dt>Comunidad</dt>
+              <dd>
+                <a
+                  href="https://www.instagram.com/lacasadelbuensazon_/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-link"
+                >
+                  @lacasadelbuensazon_
+                </a>
+              </dd>
+            </div>
+            <div class="meta-item">
+              <dt>Atención directa</dt>
+              <dd>Salón, terraza y eventos</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-frame">
+            <img
+              src="assets/img/hero-table.jpg"
+              alt="Mesa servida en La Casa del Buen Sazón con platillos tradicionales en cerámica artesanal y luz natural"
+              width="720"
+              height="860"
+              loading="eager"
+            />
+            <figcaption class="hero-caption">
+              <span class="caption-tag">Temporada actual</span>
+              <span class="caption-text">Cocina de mercado, tortillas hechas al momento y salsas tatemadas.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Filosofía / La Casa -->
+    <section class="section section-alt" id="la-casa">
+      <div class="container story-grid">
+        <div class="story-media">
+          <figure class="story-frame">
+            <img
+              src="assets/img/dish-signature.jpg"
+              alt="Costilla braseada en mole oscuro artesanal con cebollas encurtidas y tortillas de maíz"
+              width="640"
+              height="720"
+              loading="lazy"
+            />
+          </figure>
+          <aside class="story-note" aria-label="Nota de cocina">
+            <span class="note-kicker">Plato insignia</span>
+            <p class="note-title">Costilla braseada 12 horas en mole de la casa</p>
+            <p class="note-desc">Servida con ajonjolí tostado, cebolla morada encurtida y tortillas recién salidas del comal.</p>
+          </aside>
+        </div>
+
+        <div class="story-content">
+          <p class="eyebrow">Nuestra filosofía</p>
+          <h2 class="section-title">Cocina honesta, respetuosa del tiempo y del ingrediente.</h2>
+          <p class="section-text">
+            Cada plato en La Casa del Buen Sazón parte de fondos hechos desde cero, chiles tostados
+            en comal y cortes seleccionados diariamente. Creemos en la hospitalidad sin rigidez: un
+            servicio atento, porciones generosas y sabores que evocan la cocina familiar llevada a su
+            mejor expresión.
+          </p>
+
+          <div class="pillars-grid">
+            <article class="pillar-card">
+              <span class="pillar-index">01</span>
+              <h3>Fuego y tiempo</h3>
+              <p>Guisos y adobos de cocción lenta que concentran el sabor auténtico de cada especia.</p>
+            </article>
+            <article class="pillar-card">
+              <span class="pillar-index">02</span>
+              <h3>Producto del día</h3>
+              <p>Vegetales de temporada, maíz nixtamalizado y carnes frescas de proveedores locales.</p>
+            </article>
+            <article class="pillar-card">
+              <span class="pillar-index">03</span>
+              <h3>Mesa para compartir</h3>
+              <p>Entradas al centro, guarniciones caseras y bebidas artesanales pensadas para disfrutar en grupo.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Carta Interactiva -->
+    <section class="section" id="carta">
+      <div class="container">
+        <div class="section-header menu-header">
+          <div>
+            <p class="eyebrow">Propuesta gastronómica</p>
+            <h2 class="section-title">Nuestra Carta</h2>
+            <p class="section-text">
+              Filtra por tiempo o busca un ingrediente. Puedes armar una pre-selección de platillos
+              para adjuntarla directamente a tu reservación.
+            </p>
+          </div>
+
+          <!-- Resumen de pre-selección -->
+          <div class="selection-widget" id="selection-widget">
+            <div class="selection-info">
+              <span class="selection-count" id="selection-count">0 platillos</span>
+              <span class="selection-hint">en tu lista para la mesa</span>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" id="attach-selection-btn" disabled>
+              Usar en reservación
+            </button>
+          </div>
+        </div>
+
+        <!-- Controles de filtrado -->
+        <div class="menu-controls">
+          <div class="category-tabs" role="tablist" aria-label="Categorías del menú">
+            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-category="todos">Todos</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="entradas">Entradas</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="fuertes">Platos Fuertes</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="guarniciones">Guarniciones</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="postres">Postres</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="bebidas">Bebidas</button>
+          </div>
+
+          <div class="menu-filters-right">
+            <div class="tag-filters" aria-label="Filtros especiales">
+              <button type="button" class="filter-chip" data-tag="casa">De la Casa</button>
+              <button type="button" class="filter-chip" data-tag="compartir">Para Compartir</button>
+              <button type="button" class="filter-chip" data-tag="vegetariano">Vegetariano</button>
+            </div>
+
+            <div class="search-box">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" />
+                <path d="m20 20-3.5-3.5" />
+              </svg>
+              <label for="menu-search" class="sr-only">Buscar en la carta</label>
+              <input
+                type="search"
+                id="menu-search"
+                placeholder="Buscar platillo o ingrediente..."
+                autocomplete="off"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Grid dinámico de platillos -->
+        <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+
+        <div class="menu-empty" id="menu-empty" hidden>
+          <p>No encontramos platillos que coincidan con tu búsqueda actual.</p>
+          <button type="button" class="btn btn-secondary btn-sm" id="reset-filters-btn">
+            Restablecer filtros
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Espacios y Eventos -->
+    <section class="section section-dark" id="espacios">
+      <div class="container spaces-grid">
+        <div class="spaces-content">
+          <p class="eyebrow eyebrow-light">Ambiente y hospitalidad</p>
+          <h2 class="section-title title-light">Tres ambientes para cada ocasión.</h2>
+          <p class="section-text text-light">
+            Ya sea una comida familiar de domingo, una cena tranquila entre semana o una celebración
+            privada, adaptamos nuestra mesa y servicio a lo que tu encuentro necesita.
+          </p>
+
+          <ul class="spaces-list">
+            <li class="space-item">
+              <div class="space-head">
+                <h3>Salón Principal</h3>
+                <span>Hasta 48 comensales</span>
+              </div>
+              <p>Iluminación cálida, mesas amplias de nogal y acústica cuidada para conversar con comodidad.</p>
+            </li>
+            <li class="space-item">
+              <div class="space-head">
+                <h3>Terraza Jardín</h3>
+                <span>Hasta 24 comensales</span>
+              </div>
+              <p>Espacio semiabierto rodeado de vegetación aromática, ideal para tardes soleadas y sobremesas largas.</p>
+            </li>
+            <li class="space-item">
+              <div class="space-head">
+                <h3>Eventos Privados y Menús de Grupo</h3>
+                <span>Grupos desde 10 personas</span>
+              </div>
+              <p>Menús cerrados a tres o cuatro tiempos personalizados para reuniones ejecutivas, aniversarios o cumpleaños.</p>
+            </li>
+          </ul>
+
+          <button type="button" class="btn btn-light" id="event-inquiry-btn">
+            Solicitar mesa para grupo o evento
+          </button>
+        </div>
+
+        <div class="spaces-visual">
+          <figure class="spaces-frame">
+            <img
+              src="assets/img/interior-dining.jpg"
+              alt="Interior del salón principal de La Casa del Buen Sazón con muros en terracota y mesas de madera"
+              width="680"
+              height="760"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Reseñas de Comensales -->
+    <section class="section section-alt" aria-label="Opiniones de nuestros comensales">
+      <div class="container">
+        <div class="section-header centered">
+          <p class="eyebrow">Experiencia en mesa</p>
+          <h2 class="section-title">Lo que dicen quienes nos visitan</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card">
+            <p class="quote-text">
+              "El mole tiene una profundidad increíble y la atención en mesa es serena y oportuna.
+              Es nuestro lugar fijo para recibir visitas fuera de la ciudad."
+            </p>
+            <footer class="quote-author">
+              <strong>Mariana Salgado</strong>
+              <span>Comida familiar en Salón Principal</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p class="quote-text">
+              "Reservamos la terraza para un aniversario y cuidaron cada detalle sin resultar
+              invasivos. Las entradas al centro y el agua fresca de temporada son imperdibles."
+            </p>
+            <footer class="quote-author">
+              <strong>Carlos Mendoza</strong>
+              <span>Cena en Terraza Jardín</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p class="quote-text">
+              "Se nota el trabajo de cocina desde el primer bocado: tortillas calientes de verdad,
+              guisos con sazón casera y un ambiente formal pero muy acogedor."
+            </p>
+            <footer class="quote-author">
+              <strong>Elena Villalobos</strong>
+              <span>Comida de negocios</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Reservaciones -->
+    <section class="section" id="reservaciones">
+      <div class="container reservation-layout">
+        <div class="reservation-aside">
+          <p class="eyebrow">Reserva en línea</p>
+          <h2 class="section-title">Asegura tu mesa en segundos.</h2>
+          <p class="section-text">
+            Completa los datos de tu visita. Al confirmar obtendrás un folio de registro, la opción
+            de descargar el recordatorio en tu calendario y un acceso directo para enviarlo por
+            WhatsApp al equipo de recepción.
+          </p>
+
+          <div class="reservation-policies">
+            <div class="policy-row">
+              <span class="policy-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l3 2" />
+                </svg>
+              </span>
+              <div>
+                <h4>Tolerancia de llegada</h4>
+                <p>Mantenemos tu mesa reservada hasta 15 minutos después de la hora elegida.</p>
+              </div>
+            </div>
+
+            <div class="policy-row">
+              <span class="policy-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </span>
+              <div>
+                <h4>Grupos de 9 o más personas</h4>
+                <p>Para mesas amplias o menús especiales te contactaremos para confirmar montaje.</p>
+              </div>
+            </div>
+
+            <div class="policy-row">
+              <span class="policy-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </span>
+              <div>
+                <h4>Modificaciones</h4>
+                <p>Puedes cambiar horario o comensales escribiendo a nuestro Instagram o WhatsApp.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reservation-card">
+          <form id="reservation-form" novalidate>
+            <div class="form-grid">
+              <div class="form-field form-field-full">
+                <label for="res-name">Nombre completo <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="res-name"
+                  name="name"
+                  placeholder="Ej. Sofía Hernández"
+                  required
+                  autocomplete="name"
+                />
+                <span class="field-error" id="err-name" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="res-phone">Teléfono / WhatsApp <span class="req">*</span></label>
+                <input
+                  type="tel"
+                  id="res-phone"
+                  name="phone"
+                  placeholder="Ej. 55 1234 5678"
+                  required
+                  autocomplete="tel"
+                />
+                <span class="field-error" id="err-phone" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="res-email">Correo electrónico <span class="req">*</span></label>
+                <input
+                  type="email"
+                  id="res-email"
+                  name="email"
+                  placeholder="correo@ejemplo.com"
+                  required
+                  autocomplete="email"
+                />
+                <span class="field-error" id="err-email" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="res-date">Fecha de visita <span class="req">*</span></label>
+                <input type="date" id="res-date" name="date" required />
+                <span class="field-error" id="err-date" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="res-guests">Comensales <span class="req">*</span></label>
+                <select id="res-guests" name="guests" required>
+                  <option value="1">1 persona</option>
+                  <option value="2" selected>2 personas</option>
+                  <option value="3">3 personas</option>
+                  <option value="4">4 personas</option>
+                  <option value="5">5 personas</option>
+                  <option value="6">6 personas</option>
+                  <option value="8">8 personas</option>
+                  <option value="10+">10 o más personas (Evento)</option>
+                </select>
+              </div>
+
+              <div class="form-field form-field-full">
+                <span class="field-label">Horario disponible <span class="req">*</span></span>
+                <div class="time-slots" id="time-slots" role="radiogroup" aria-label="Horarios disponibles">
+                  <button type="button" class="slot-btn" data-time="13:00">13:00</button>
+                  <button type="button" class="slot-btn" data-time="14:30">14:30</button>
+                  <button type="button" class="slot-btn is-selected" data-time="16:00">16:00</button>
+                  <button type="button" class="slot-btn" data-time="19:00">19:00</button>
+                  <button type="button" class="slot-btn" data-time="20:30">20:30</button>
+                  <button type="button" class="slot-btn" data-time="21:45">21:45</button>
+                </div>
+                <input type="hidden" id="res-time" name="time" value="16:00" />
+              </div>
+
+              <div class="form-field">
+                <label for="res-zone">Zona preferida</label>
+                <select id="res-zone" name="zone">
+                  <option value="Salón Principal">Salón Principal</option>
+                  <option value="Terraza Jardín">Terraza Jardín</option>
+                  <option value="Barra del Chef">Barra del Chef</option>
+                  <option value="Sin preferencia">Sin preferencia</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="res-occasion">Motivo de visita</label>
+                <select id="res-occasion" name="occasion">
+                  <option value="Comida / Cena casual">Comida o cena casual</option>
+                  <option value="Aniversario">Aniversario</option>
+                  <option value="Cumpleaños">Cumpleaños</option>
+                  <option value="Reunión de negocios">Reunión de negocios</option>
+                  <option value="Evento privado">Evento privado</option>
+                </select>
+              </div>
+
+              <div class="form-field form-field-full">
+                <label for="res-notes">Alergias, peticiones especiales o platillos pre-seleccionados</label>
+                <textarea
+                  id="res-notes"
+                  name="notes"
+                  rows="3"
+                  placeholder="Indícanos si requieres silla alta, mesa tranquila, alergias alimentarias o si deseas apartar algún plato de la carta..."
+                ></textarea>
+              </div>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary btn-full">
+                Confirmar solicitud de reservación
+              </button>
+              <p class="form-disclaimer">
+                Sin cargos anticipados. Tu solicitud genera un comprobante inmediato para confirmar con recepción.
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Ubicación y Contacto -->
+    <section class="section section-alt" id="ubicacion">
+      <div class="container contact-grid">
+        <div class="contact-card">
+          <p class="eyebrow">Visítanos</p>
+          <h2 class="section-title">Horarios y Contacto</h2>
+          <dl class="contact-details">
+            <div>
+              <dt>Dirección</dt>
+              <dd>Calle Mier y Pesado 138, Col. Del Valle Norte, Ciudad de México</dd>
+            </div>
+            <div>
+              <dt>Horarios de servicio</dt>
+              <dd>
+                Martes a Viernes: 13:00 – 22:30 h<br />
+                Sábado y Domingo: 13:00 – 23:00 h<br />
+                Lunes: Cerrado por descanso
+              </dd>
+            </div>
+            <div>
+              <dt>Instagram oficial</dt>
+              <dd>
+                <a
+                  href="https://www.instagram.com/lacasadelbuensazon_/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-link"
+                >
+                  instagram.com/lacasadelbuensazon_
+                </a>
+              </dd>
+            </div>
+            <div>
+              <dt>Reservaciones y eventos</dt>
+              <dd>
+                <a href="tel:+525500000000" class="inline-link">+52 55 0000 0000</a>
+                <span class="muted-note"> (Actualiza este número con tu línea directa)</span>
+              </dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="map-panel" aria-label="Mapa de referencia y servicios del restaurante">
+          <div class="map-visual">
+            <div class="map-pin-card">
+              <span class="pin-badge">La Casa del Buen Sazón</span>
+              <h3>Del Valle Norte</h3>
+              <p>Estacionamiento con valet disponible en puerta a partir de las 13:00 h.</p>
+              <a
+                href="https://www.instagram.com/lacasadelbuensazon_/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-sm"
+              >
+                Ver novedades en Instagram
+              </a>
+            </div>
+          </div>
+
+          <div class="amenities-strip">
+            <div class="amenity">
+              <strong>Valet Parking</strong>
+              <span>Disponible todos los días de servicio</span>
+            </div>
+            <div class="amenity">
+              <strong>Opciones Vegetarianas</strong>
+              <span>Preparadas al momento en cocina</span>
+            </div>
+            <div class="amenity">
+              <strong>Acceso Universal</strong>
+              <span>Planta baja sin escalones en salón</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-title">La Casa del Buen Sazón</p>
+        <p class="footer-desc">Cocina tradicional de fuego lento, hospitalidad cercana y mesa para compartir.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#la-casa">La Casa</a>
+        <a href="#carta">La Carta</a>
+        <a href="#espacios">Espacios</a>
+        <a href="#reservaciones">Reservaciones</a>
+        <a
+          href="https://www.instagram.com/lacasadelbuensazon_/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Instagram
+        </a>
+      </div>
+
+      <p class="footer-copy">
+        &copy; <span id="current-year"></span> La Casa del Buen Sazón. Todos los derechos reservados.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Modal de Confirmación de Reservación -->
+  <div class="modal-backdrop" id="confirmation-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Cerrar confirmación">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+        </svg>
+      </button>
+
+      <div class="modal-header">
+        <span class="modal-badge">Solicitud registrada</span>
+        <h3 id="modal-title">Tu mesa está en camino</h3>
+        <p class="modal-folio">Folio: <strong id="folio-code">LCBS-0000</strong></p>
+      </div>
+
+      <div class="modal-summary" id="modal-summary"></div>
+
+      <div class="modal-actions">
+        <a
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-full"
+          id="whatsapp-confirm-link"
+        >
+          Enviar confirmación por WhatsApp
+        </a>
+        <div class="modal-secondary-actions">
+          <button type="button" class="btn btn-secondary btn-sm" id="download-ics-btn">
+            Agregar al calendario (.ics)
+          </button>
+          <button type="button" class="btn btn-outline btn-sm" id="copy-summary-btn">
+            Copiar resumen
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Notificación Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
